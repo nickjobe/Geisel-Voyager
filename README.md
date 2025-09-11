@@ -2,7 +2,7 @@
 
 ## Overview
 
-We built two remote-controlled quadcopters from scratch in 10 weeks.
+We built two remote-controlled quadcopters from scratch in 10 weeks. This repository was made to document the process we took in building this quadcopter. It does not have the firmware or hardware source files to comply with the academic integrity policies of UC San Diego.
 
 ![Jingles Quads](images/JinglesQuads.png)
 
