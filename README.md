@@ -27,7 +27,7 @@ Skills/Topics we learned:
 Since we had 10 weeks to design and develop the PCB for stable flight, we used a testing board to allow us to work on the hardware and software in parallel. Below are the general steps that we took for acheiving stable flight.
 
 ### PCB Design
-1. [Building the Schematic](https://github.com/UCSD-Quadcopter-Class/quadcopter-jingles/blob/main/Progress/Building%20the%20Schematic.md)
+1. [Building the Schematic](blob/main/Progress/Building%20the%20Schematic.md)
 2. [Laying out the board](https://github.com/UCSD-Quadcopter-Class/quadcopter-jingles/blob/main/Progress/Laying%20Out%20the%20Board.md)
 ### PCB Assembly
 3. [Assembling the PCB](https://github.com/UCSD-Quadcopter-Class/quadcopter-jingles/blob/main/Progress/Assembling%20the%20PCB.md)
