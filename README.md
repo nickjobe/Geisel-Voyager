@@ -28,11 +28,11 @@ Since we had 10 weeks to design and develop the PCB for stable flight, we used a
 
 ### PCB Design
 1. [Building the Schematic](Progress/Building%20the%20Schematic.md)
-2. [Laying out the board](https://github.com/UCSD-Quadcopter-Class/quadcopter-jingles/blob/main/Progress/Laying%20Out%20the%20Board.md)
+2. [Laying out the board](Progress/Laying%20Out%20the%20Board.md)
 ### PCB Assembly
-3. [Assembling the PCB](https://github.com/UCSD-Quadcopter-Class/quadcopter-jingles/blob/main/Progress/Assembling%20the%20PCB.md)
+3. [Assembling the PCB](Progress/Assembling%20the%20PCB.md)
 ### Software
-4. [Programming the hardware](https://github.com/UCSD-Quadcopter-Class/quadcopter-jingles/blob/main/Progress/Programming%20the%20Hardware.md)
-5. [Sensing and control](https://github.com/UCSD-Quadcopter-Class/quadcopter-jingles/blob/main/Progress/Sensing%20and%20Control.md)
+4. [Programming the hardware](Progress/Programming%20the%20Hardware.md)
+5. [Sensing and control](Progress/Sensing%20and%20Control.md)
 ### Flight
-6. [Flight](https://github.com/UCSD-Quadcopter-Class/quadcopter-jingles/blob/main/Progress/Flight.md)
+6. [Flight](Progress/Flight.md)
