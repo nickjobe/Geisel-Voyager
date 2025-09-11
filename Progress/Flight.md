@@ -22,7 +22,7 @@ There were 7 flight levels outlined to us that built up to stable, sustained fli
 6. Sustained flight (>12 inches, >10 seconds, demonstrate yaw control)
 7. Sustained flight (fly long enough to consume an entire battery)
 
-This served as a guidline on how to slowly improve out piloting skills.
+This served as a guidline on how to slowly improve our piloting skills.
 
 ## Final Flight
 
